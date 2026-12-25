@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: お問い合わせフォーム / Contact Form
+    url: https://docs.google.com/forms/d/e/1FAIpQLSc5OPuN9nSpbW4EN77zv23ZqusGUVyOnEavphmY-yjV40nj-g/viewform
+    about: 非公開のお問い合わせやサポート依頼はこちらから送信できます。Google アカウントは不要です。 / Send a private inquiry or support request. No Google sign-in required.
   - name: よくある質問（日本語）
     url: https://kenjitayama.github.io/shortshot-site/ja/support/
     about: Issue を作成する前に、ShortShot のよくある質問をご確認ください。
