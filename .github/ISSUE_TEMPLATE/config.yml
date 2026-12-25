@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: よくある質問（日本語）
+    url: https://kenjitayama.github.io/shortshot-site/ja/support/
+    about: Issue を作成する前に、ShortShot のよくある質問をご確認ください。
+  - name: FAQ (English)
+    url: https://kenjitayama.github.io/shortshot-site/en/support/
+    about: Please check the ShortShot FAQ before opening an issue.
